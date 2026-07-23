@@ -1,0 +1,1 @@
+var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js';s.onload=function(){var e=new CustomEvent('gsapReady');window.dispatchEvent(e)};document.head.appendChild(s);
