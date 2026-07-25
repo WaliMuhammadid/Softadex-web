@@ -108,6 +108,7 @@
           ("ontouchstart" in o ||
             (o.DocumentTouch && c instanceof DocumentTouch)) &&
             (n.className += t + "touch"));
+        n.className += " hero-loading";
       })(window, document);
     </script>
     <link
@@ -297,6 +298,29 @@
         #hero-text-wrapper {
           transform: scale(1.2);
         }
+      }
+    </style>
+
+    <style>
+      html.hero-loading.w-mod-js:not(.w-mod-ix3)
+        #hero-text-wrapper
+        :is(
+          .rewards-rating-wrapper,
+          .social-links > div[data-animation-type="lottie"],
+          .upwork,
+          .image-101,
+          .image-102,
+          .head-h1-component,
+          .text-span-140,
+          .btn-hero.repear,
+          .para-text-md.description-light.text-medium
+        ) {
+        opacity: 0 !important;
+        visibility: visible !important;
+      }
+
+      #hero-text-wrapper .hero-word {
+        will-change: transform, opacity;
       }
     </style>
 
@@ -5935,8 +5959,14 @@
       integrity="sha384-WTyKh1QEVAxNSMKiUg7W0nhJrFrhp0mg6cX8CI8mWHWd8UsEEP40Q2EV7e9uAWiI"
       crossorigin="anonymous"
     ></script>
-    <script src="./js/gsap.min.js" type="text/javascript"></script>
-    <script src="./js/ScrollTrigger.min.js" type="text/javascript"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+      type="text/javascript"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+      type="text/javascript"
+    ></script>
     <script src="./js/SplitText.min.js" type="text/javascript"></script>
     <script>
       document.addEventListener("DOMContentLoaded", function () {
@@ -6184,10 +6214,7 @@
         if (e.key === "Escape") closeVP();
       });
     </script>
-    <script
-      src="./js/696f172efacb311f86007ec0%2F689e5ba67671442434f3ca35%2F69e618c907c6df9a524a8e46%2Fhero_gsap_animations-1.0.0.js"
-      type="text/javascript"
-    ></script>
+    <script src="./js/hero-animations.js" type="text/javascript"></script>
     <script>
       // Global click interceptor for pretty URLs and shadow DOM elements
       document.addEventListener(

@@ -1,0 +1,8 @@
+{
+  "name": "sotadex-website",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
